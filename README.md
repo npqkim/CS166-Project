@@ -16,7 +16,16 @@ Bounty Hunter is a bug bounty portal. Companies post bounties, hackers accept th
 - **VS Code or Regular Terminal**  (optional, we used its terminal to run everything)
 - **Python 3** (only needed for the indexing part, to make the large test data)
 
-## 2. Setting up the database (only once)
+## 2. Getting the code
+
+Clone the repo and go into the project folder:
+
+```bash
+git clone https://github.com/npqkim/CS166-Project.git
+cd CS166-Project
+```
+
+## 3. Setting up the database (only once)
 
 Make sure PostgreSQL is running. Open a terminal in this folder and run:
 
@@ -33,7 +42,7 @@ psql -d bounty_hunter -f test_constraints.sql
 
 On Windows, add `-U postgres` to each command (for example `psql -U postgres -d bounty_hunter -f load_data.sql`) and type the postgres password when it asks.
 
-## 3. Connection settings
+## 4. Connection settings
 
 The connection settings are at the top of `BountyHunterApp.java`:
 
@@ -47,7 +56,7 @@ private static final String PASSWORD = "";
 - On Windows, put the password you chose when installing PostgreSQL.
 - If your database has a different name or port, change `URL`.
 
-## 4. Running the app
+## 5. Running the app
 
 PostgreSQL has to be running first. Then, from this folder:
 
@@ -58,7 +67,7 @@ java -cp ".;postgresql-42.7.2.jar" BountyHunterApp        # Windows
 ```
 
 
-## 5. Using the app
+## 6. Using the app
 
 There is one tab for each main table, plus a Queries tab. Every tab works the same way:
 
@@ -98,7 +107,7 @@ Rules the app also checks:
 - a bounty can't be paused or closed while it has Pending reports
 - reputation_score = 10 x the hacker's Resolved reports (updated automatically)
 
-## 6. Going back to the original data
+## 7. Going back to the original data
 
 To undo everything we changed to go to the sample data:
 
@@ -107,7 +116,7 @@ psql -d bounty_hunter -f bounty_hunter_tables.sql
 psql -d bounty_hunter -f load_data.sql
 ```
 
-## 7. Queries (`queries.sql` and the Queries tab)
+## 8. Queries (`queries.sql` and the Queries tab)
 
 | # | Query | Type |
 |---|---|---|
@@ -119,7 +128,7 @@ psql -d bounty_hunter -f load_data.sql
 | 6 | Resolved reports that haven't been paid yet | our choice |
 
 
-## 8. Indexing (`index.sql`)
+## 9. Indexing (`index.sql`)
 
 The sample data is too small for indexes to matter, so `index.sql` runs on a bigger copy of the data in a separate database. It doesn't interact with the app.
 
@@ -135,7 +144,7 @@ psql -d bounty_hunter_large -f index.sql
 
 It runs two queries with `EXPLAIN ANALYZE`, creates the indexes, then runs them again so the plans and times can be compared.
 
-## 9. Files
+## 910. Files
 
 | File | What it is |
 |---|---|
