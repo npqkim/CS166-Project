@@ -144,7 +144,7 @@ psql -d bounty_hunter_large -f index.sql
 
 It runs two queries with `EXPLAIN ANALYZE`, creates the indexes, then runs them again so the plans and times can be compared.
 
-## 910. Files
+## 10. Files
 
 | File | What it is |
 |---|---|
