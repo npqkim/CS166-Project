@@ -1,0 +1,12 @@
+bounty_id,company_id,category_id,title,target_url,reward_amount,status,closed_by_company_id
+1,1,2,Find Cross-Site Scripting in Search Endpoint,https://search-endpoint.company1.example.com,2350,Active,
+2,1,4,Find Insecure Direct Object Reference in Login API,https://login-api.company1.example.com,1900,Closed,1
+3,2,6,Find Server-Side Request Forgery in Password Reset,https://password-reset.company2.example.com,3750,Active,
+4,2,2,Find Cross-Site Scripting in Search Endpoint,https://search-endpoint.company2.example.com,2000,Active,
+5,2,1,Find SQL Injection in Payments API,https://payments-api.company2.example.com,6750,Paused,
+6,5,1,Find SQL Injection in Webhook Handler,https://webhook-handler.company5.example.com,2400,Active,
+7,5,5,Find Cross-Site Request Forgery in File Upload,https://file-upload.company5.example.com,1400,Active,
+8,6,5,Find Cross-Site Request Forgery in Admin Portal,https://admin-portal.company6.example.com,450,Paused,
+9,6,2,Find Cross-Site Scripting in Checkout Page,https://checkout-page.company6.example.com,2450,Active,
+10,7,1,Find SQL Injection in Partner Dashboard,https://partner-dashboard.company7.example.com,7050,Active,
+11,7,6,Find Server-Side Request Forgery in Webhook Handler,https://webhook-handler.company7.example.com,3200,Active,

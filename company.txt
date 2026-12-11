@@ -1,0 +1,11 @@
+company_id,company_name,contact_email,industry,verified_status
+1,Granite Systems,security@granitesystems.example.com,Technology,true
+2,Redwood Retail,security@redwoodretail.example.com,E-commerce,true
+3,Meridian Retail,security@meridianretail.example.com,E-commerce,false
+4,Harborview Bank,security@harborviewbank.example.com,Finance,false
+5,Ironleaf Retail,security@ironleafretail.example.com,E-commerce,true
+6,Silverlake Retail,security@silverlakeretail.example.com,E-commerce,true
+7,Kestrel Media,security@kestrelmedia.example.com,Media,true
+8,Juniper Labs,security@juniperlabs.example.com,Technology,false
+9,Pinecrest Bank,security@pinecrestbank.example.com,Finance,false
+10,Foxglove Logistics,security@foxglovelogistics.example.com,Transportation,false

@@ -1,0 +1,19 @@
+payout_id,company_id,hacker_id,report_id,amount,payment_date,transaction_method
+1,5,1,2,1400,2026-05-25,Bank Transfer
+2,5,2,5,2400,2025-12-16,Bank Transfer
+3,6,3,7,1225.0,2026-02-25,Bank Transfer
+4,1,4,8,1900,2025-09-01,PayPal
+5,2,7,14,3750,2025-09-09,PayPal
+6,5,8,16,1400,2026-03-21,Bank Transfer
+7,7,10,21,7050,2025-10-15,Bank Transfer
+8,2,11,24,2000,2026-03-07,Check
+9,5,11,25,2400,2025-02-10,Bank Transfer
+10,2,12,27,3750,2025-09-04,Bank Transfer
+11,5,13,28,2400,2026-05-01,Bank Transfer
+12,7,13,29,3200,2025-05-03,Bank Transfer
+13,2,14,31,6750,2026-11-05,PayPal
+14,1,17,35,1900,2025-07-18,Check
+15,1,19,42,1900,2026-08-22,PayPal
+16,6,19,43,225.0,2026-04-05,Bank Transfer
+17,5,21,47,1400,2026-08-08,Check
+18,2,24,52,3375.0,2025-01-24,Bank Transfer

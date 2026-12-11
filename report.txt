@@ -1,0 +1,54 @@
+report_id,hacker_id,bounty_id,category_id,reviewed_by_company_id,exploit_steps,status,submission_date
+1,1,5,1,2,1. Open the Payments API. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Triaged,2025-09-12 08:10:00
+2,1,7,5,5,1. Open the File Upload. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Resolved,2026-04-17 11:19:00
+3,1,7,5,5,1. Open the File Upload. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Resolved,2026-11-07 06:25:00
+4,2,6,1,5,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Duplicate,2026-10-19 16:25:00
+5,2,6,1,5,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Resolved,2025-12-06 00:07:00
+6,3,6,1,5,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Duplicate,2026-09-03 13:22:00
+7,3,9,2,6,1. Open the Checkout Page. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Resolved,2026-01-30 18:12:00
+8,4,2,5,1,1. Open the Login API. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Resolved,2025-07-21 11:27:00
+9,4,3,6,,1. Open the Password Reset. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Pending,2025-05-08 23:57:00
+10,4,9,2,6,1. Open the Checkout Page. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Triaged,2025-10-30 17:08:00
+11,5,3,6,2,1. Open the Password Reset. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Triaged,2026-03-25 19:36:00
+12,6,6,1,,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Pending,2026-04-08 18:38:00
+13,6,10,1,7,1. Open the Partner Dashboard. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Triaged,2026-04-30 23:10:00
+14,7,3,6,2,1. Open the Password Reset. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Resolved,2025-08-19 07:43:00
+15,7,7,5,,1. Open the File Upload. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Pending,2026-09-14 19:54:00
+16,8,7,5,5,1. Open the File Upload. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Resolved,2026-02-14 07:09:00
+17,8,7,5,5,1. Open the File Upload. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Duplicate,2025-04-20 13:14:00
+18,9,9,2,6,1. Open the Checkout Page. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Triaged,2026-04-01 03:29:00
+19,9,9,2,,1. Open the Checkout Page. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Pending,2026-08-23 17:38:00
+20,9,10,1,7,1. Open the Partner Dashboard. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Triaged,2026-08-10 13:53:00
+21,10,10,1,7,1. Open the Partner Dashboard. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Resolved,2025-09-11 20:17:00
+22,11,3,6,,1. Open the Password Reset. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Pending,2025-10-20 07:17:00
+23,11,4,2,,1. Open the Search Endpoint. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Pending,2026-01-28 22:09:00
+24,11,4,2,2,1. Open the Search Endpoint. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Resolved,2026-02-22 10:34:00
+25,11,6,1,5,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Resolved,2025-01-21 18:24:00
+26,12,3,6,,1. Open the Password Reset. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Pending,2026-03-06 17:47:00
+27,12,3,4,2,1. Open the Password Reset. 2. Send a crafted request testing for insecure direct object reference. 3. Observe the unexpected response.,Resolved,2025-08-13 08:27:00
+28,13,6,1,5,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Resolved,2026-04-24 04:39:00
+29,13,11,6,7,1. Open the Webhook Handler. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Resolved,2025-03-27 20:27:00
+30,13,11,6,,1. Open the Webhook Handler. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Pending,2025-02-21 08:24:00
+31,14,5,3,2,1. Open the Payments API. 2. Send a crafted request testing for authentication bypass. 3. Observe the unexpected response.,Resolved,2026-10-11 13:16:00
+32,15,6,2,,1. Open the Webhook Handler. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Pending,2026-07-24 02:49:00
+33,15,10,1,,1. Open the Partner Dashboard. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Pending,2026-07-10 04:15:00
+34,16,3,6,2,1. Open the Password Reset. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Duplicate,2026-01-13 05:38:00
+35,17,2,1,1,1. Open the Login API. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Resolved,2025-06-27 09:36:00
+36,17,4,2,2,1. Open the Search Endpoint. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Triaged,2025-08-17 18:44:00
+37,17,4,2,2,1. Open the Search Endpoint. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Duplicate,2026-04-05 21:38:00
+38,18,4,2,2,1. Open the Search Endpoint. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Triaged,2025-09-18 16:41:00
+39,18,6,6,5,1. Open the Webhook Handler. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Duplicate,2026-10-12 14:45:00
+40,18,6,1,,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Pending,2026-05-08 20:17:00
+41,19,2,4,1,1. Open the Login API. 2. Send a crafted request testing for insecure direct object reference. 3. Observe the unexpected response.,Duplicate,2026-01-03 10:54:00
+42,19,2,4,1,1. Open the Login API. 2. Send a crafted request testing for insecure direct object reference. 3. Observe the unexpected response.,Resolved,2026-07-09 07:48:00
+43,19,8,5,6,1. Open the Admin Portal. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Resolved,2026-03-02 05:31:00
+44,19,9,6,6,1. Open the Checkout Page. 2. Send a crafted request testing for server-side request forgery. 3. Observe the unexpected response.,Triaged,2026-01-11 17:00:00
+45,19,10,1,,1. Open the Partner Dashboard. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Pending,2026-10-24 07:44:00
+46,20,4,2,2,1. Open the Search Endpoint. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Triaged,2025-10-29 07:25:00
+47,21,7,5,5,1. Open the File Upload. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Resolved,2026-07-23 23:35:00
+48,22,4,2,,1. Open the Search Endpoint. 2. Send a crafted request testing for cross-site scripting. 3. Observe the unexpected response.,Pending,2025-05-04 23:12:00
+49,22,8,5,6,1. Open the Admin Portal. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Triaged,2025-07-16 06:47:00
+50,23,6,1,5,1. Open the Webhook Handler. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Duplicate,2025-10-17 03:53:00
+51,24,2,4,1,1. Open the Login API. 2. Send a crafted request testing for insecure direct object reference. 3. Observe the unexpected response.,Duplicate,2025-10-08 01:03:00
+52,24,5,1,2,1. Open the Payments API. 2. Send a crafted request testing for sql injection. 3. Observe the unexpected response.,Resolved,2025-01-13 18:18:00
+53,24,7,5,,1. Open the File Upload. 2. Send a crafted request testing for cross-site request forgery. 3. Observe the unexpected response.,Pending,2026-05-05 03:52:00
